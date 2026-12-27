@@ -1,0 +1,10 @@
+{
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 800,
+    "editor.formatOnSave": true,
+    "git.enableSmartCommit": true,
+    "git.postCommitCommand": "sync",
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "workbench.editor.enablePreview": false
+  }
+  

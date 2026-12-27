@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Magnata – Ficha de Serviço</string>
+    <string name="search_hint">Buscar (Nome, Telefone, Placa)</string>
+    <string name="new_service">Novo Atendimento</string>
+    <string name="clients">Clientes</string>
+    <string name="vehicles">Veículos</string>
+    <string name="orders">Fichas</string>
+    <string name="edit">Editar</string>
+    <string name="new_order">Nova Ficha</string>
+    <string name="export_pdf">Exportar PDF</string>
+    <string name="share">Compartilhar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+</resources>
+
